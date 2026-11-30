@@ -1,0 +1,9 @@
+[project]
+name = "real-estate-management-backend"
+version = "0.1.0"
+description = "FastAPI backend for the Real Estate Management System (PostgreSQL realestate schema)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
